@@ -1,0 +1,120 @@
+body {
+    background-color: #f4f4f4;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    transition: 
+    background-color 0.5s ease, color 0.5s ease;
+}
+
+body.no-transition {
+    transition: none;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+h1 {
+    font-family: 'Arial Black', Gadget, sans-serif;
+    color: #333;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#converter-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+.decimal-label {
+    font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#number {
+    width: 300px;
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+#convert-btn {
+    width: 160px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: #00a6ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#convert-btn:hover {
+    background-color: #008ae6;
+}
+
+#output {
+    margin-top: 20px;
+    font-size: 20px;
+    font-weight: bold;
+    color: #555;
+}
+
+.dark-mode {
+    background-color: #121212;
+    color: #e0e0e0;
+}
+
+.dark-mode h1 {
+    color: #f0f0f0;
+}
+
+#theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+    padding: 10px 15px;
+    font-size: 14px;
+    background-color: #00a6ff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#theme-icon {
+    display: inline-block;
+    transition: transform 0.3s ease, opacity 0.3s ease;
+    transform: scaleX(-1);
+}
+
+#theme-icon.animate {
+    animation: flip-pop 0.45s ease;
+}
+
+@keyframes flip-pop {
+    0% { transform: rotateY(0deg) scale(1); opacity: 1; }
+    50% { transform: rotateY(90deg) scale(0.7); opacity: 0.2; }
+    100% { transform: rotateY(180deg) scale(1); opacity: 1; }
+}
+
+#theme-icon:hover {
+    transform: scale(1.1);
+}
+
+#theme-toggle:hover {
+    background-color: #008ae6;
+}
+
+
